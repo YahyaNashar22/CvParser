@@ -1,0 +1,11 @@
+{
+  "filePaths": [
+    "C:\\Users\\Yahya-FrequenC\\Desktop\\cv-khaledSaleh.pdf",
+    "C:\\Users\\Yahya-FrequenC\\Desktop\\mohammad-abbas-cv.pdf"
+  ],
+  "criteria": {
+    "requiredSkills": [ "Typescript", "Mongo", "React" ],
+    "niceToHaveSkills": [ "AWS", "Flutter", "Docker" ],
+    "minimumYearsExperience": 2
+  }
+}
